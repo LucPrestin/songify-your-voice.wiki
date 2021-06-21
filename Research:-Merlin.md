@@ -1,4 +1,4 @@
-### Merlin 
+# Merlin 
 
 * is a speech synthesis toolkit for neural network based speech synthesis
 * takes linguistic features (spoken words) as input
