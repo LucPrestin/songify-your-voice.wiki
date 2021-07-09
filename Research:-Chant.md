@@ -3,7 +3,7 @@
 - A synthesizer for creating a sung voice, but also more abstract sounds
 - Developed at IRCAM in the early 1980s
 - [http://anasynth.ircam.fr/home/english/media/singing-synthesis-chant-program](http://anasynth.ircam.fr/home/english/media/singing-synthesis-chant-program)
-- `https://support.ircam.fr/docs/om-libraries/om-chant/co/OM-Chant.html`
+- [https://support.ircam.fr/docs/om-libraries/om-chant/co/OM-Chant.html](https://support.ircam.fr/docs/om-libraries/om-chant/co/OM-Chant.html)
 
 # Usage possibilities
 
