@@ -1,0 +1,19 @@
+_This is refering to the issue "front end technologies to use supercollider/puredata/openmusic/whatever as backend"._
+
+# Possible Frontend Development Frameworks
+
+* React
+* Angular
+* Vue.js
+
+Digging deeper into the frameworks, we have discovered Web Audio API, with which we are able to develop directly in the frontend and processing audio there. Therefore no further investigation was put into connecting to supercollider/puredata/openmusic as backend.
+
+## Web Audio API
+
+Web Audio API and Oscillators: https://modernweb.com/creating-sound-web-audio-api-oscillators/
+
+## Tone.js
+
+Github: https://tonejs.github.io/
+Examples to be used with Tone.js: https://tonejs.github.io/examples/
+Demos: https://tonejs.github.io/demos
