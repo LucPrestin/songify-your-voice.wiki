@@ -6,7 +6,7 @@ _This is refering to the issue "[Look into front end technologies to use superco
 * Angular
 * Vue.js
 
-Digging deeper into the frameworks, we have discovered Web Audio API, with which we are able to develop directly in the frontend and processing audio there. Therefore no further investigation was put into connecting to supercollider/puredata/openmusic as backend.
+Digging deeper into the frameworks, we have discovered Web Audio API, with which we are able to develop directly in the frontend and processing audio there. Therefore there was no further investigation in regards of connecting to supercollider/puredata/openmusic as backend.
 
 ## Web Audio API
 
