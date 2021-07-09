@@ -1,4 +1,4 @@
-_This is refering to the issue "front end technologies to use supercollider/puredata/openmusic/whatever as backend"._
+_This is refering to the issue "[Look into front end technologies to use supercollider/puredata/openmusic/whatever as backend](https://github.com/LucPrestin/songify-your-voice/issues/7)"._
 
 # Possible Frontend Development Frameworks
 
